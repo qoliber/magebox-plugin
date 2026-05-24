@@ -1,0 +1,8 @@
+{
+  "name": "qoliber-magebox",
+  "version": "0.1.0",
+  "description": "Detect and drive MageBox-managed Magento/MageOS projects from Claude Code: start/stop services, run custom commands, onboard (clone/fetch/sync), and control PHP — via the magebox CLI.",
+  "author": { "name": "Qoliber", "email": "jwinkler@qoliber.com" },
+  "homepage": "https://github.com/qoliber/magebox-plugin",
+  "license": "MIT"
+}

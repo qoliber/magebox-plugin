@@ -1,0 +1,15 @@
+{
+  "name": "magebox",
+  "owner": {
+    "name": "Qoliber",
+    "email": "jwinkler@qoliber.com"
+  },
+  "description": "Qoliber's MageBox plugin marketplace for Claude Code.",
+  "plugins": [
+    {
+      "name": "qoliber-magebox",
+      "source": ".",
+      "description": "Detect and operate MageBox-managed Magento projects: services, custom commands, onboarding, and PHP control."
+    }
+  ]
+}
